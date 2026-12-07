@@ -1,3 +1,5 @@
+<img src=".claude-plugin/icon.png" alt="Clair" width="96" align="right">
+
 # Clair dla czatów AI: wtyczka MCP i skille
 
 **Clair** to darmowy bot Discord z panelem www. Poziomy i EXP, ekonomia, moderacja, ochrona przed rajdami i spamem, powitania, giveawaye, gry i wiele innych modułów, wszystko ustawiane w [panelu Clair](https://hub.clairbot.app).
@@ -9,6 +11,7 @@ To repozytorium pozwala zarządzać serwerem z czatu AI (Claude, ChatGPT, Copilo
 - Dokumentacja: https://clairbot.app/doc/ai/intro
 - Dodaj Clair do serwera: [zaproszenie](https://discord.com/oauth2/authorize?client_id=1467998532333207866&permissions=8&integration_type=0&scope=bot+applications.commands)
 - Pomoc: [serwer Discord Clair](https://discord.gg/tg65hHrZ7c)
+- Prywatność: [polityka prywatności](https://clairbot.app/polityka-prywatnosci)
 
 ## Co tu jest
 

@@ -1,7 +1,15 @@
 {
   "name": "clairbot",
-  "owner": { "name": "Clair", "url": "https://clairbot.app" },
+  "description": "Clair, bot Discord z panelem www: wtyczka MCP i skille do zarządzania serwerem z czatu AI.",
+  "owner": {
+    "name": "Clair",
+    "url": "https://clairbot.app"
+  },
   "plugins": [
-    { "name": "clair", "source": "./", "description": "Wtyczka MCP Clair i siedem skilli do zarządzania serwerem Discord z czatu AI." }
+    {
+      "name": "clair",
+      "source": "./",
+      "description": "Wtyczka MCP Clair i siedem skilli do zarządzania serwerem Discord z czatu AI."
+    }
   ]
 }
