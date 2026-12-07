@@ -97,11 +97,11 @@ Po dodaniu wtyczki otworzy się panel Clair. Wybierasz serwery i poziom dostępu
 | To co wyżej oraz użytkownicy i rangi | Także rangi, kary i kary automatyczne |
 | Wszystko, razem z kanałami i rolami Discorda | Także kanały, role i budowa serwera |
 
-<!-- screen: docs/screenshots/zgoda.png -->
+<img src="docs/screenshots/zgoda.png" alt="Ekran zgody: wybór serwerów i poziomu dostępu" width="420">
 
 Poziom zmienisz albo odłączysz aplikację w panelu: Narzędzia, Połączone aplikacje AI. Wszystkie zmiany (z panelu i z czatu) są w zakładce Historia zmian.
 
-<!-- screen: docs/screenshots/polaczone-aplikacje.png -->
+<img src="docs/screenshots/polaczone-aplikacje.png" alt="Panel Clair: Narzędzia, Połączone aplikacje AI" width="640">
 
 ## Skille
 
