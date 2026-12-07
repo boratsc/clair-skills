@@ -1,0 +1,10 @@
+{
+  "name": "clair",
+  "version": "1.0.0",
+  "description": "Clair, bot Discord z panelem www: wtyczka MCP i skille do bezpiecznego zarządzania serwerem z czatu AI.",
+  "author": { "name": "Clair", "url": "https://clairbot.app" },
+  "homepage": "https://clairbot.app/doc/ai/intro",
+  "repository": "https://github.com/boratsc/clair-skills",
+  "license": "MIT",
+  "keywords": ["discord", "bot", "mcp", "clair"]
+}

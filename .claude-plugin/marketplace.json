@@ -1,0 +1,7 @@
+{
+  "name": "clairbot",
+  "owner": { "name": "Clair", "url": "https://clairbot.app" },
+  "plugins": [
+    { "name": "clair", "source": "./", "description": "Wtyczka MCP Clair i siedem skilli do zarządzania serwerem Discord z czatu AI." }
+  ]
+}

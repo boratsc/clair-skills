@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "clair": { "type": "http", "url": "https://hub.clairbot.app/mcp" }
+  }
+}
